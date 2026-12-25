@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comma-archive-python"
+version = "0.1.0"
+description = "Unofficial sample: reads and checks a Comma Compliance archive over its API."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = ["Private :: Do Not Upload"]
+
+[tool.setuptools]
+py-modules = ["comma_archive"]
